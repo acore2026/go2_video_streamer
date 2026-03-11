@@ -1,0 +1,32 @@
+# Build directory
+build/
+cmake-build-*/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Compiled files
+*.o
+*.a
+*.so
+*.exe
+go2_video_streamer
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Video files
+*.mp4
+*.avi
+*.h264
+*.264
+
+# Logs
+*.log
